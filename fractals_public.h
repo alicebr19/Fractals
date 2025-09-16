@@ -1,0 +1,32 @@
+/*
+ * Fractal Recursion Problems
+ * This file declares necessary function prototypes, so that other files
+ * are able to call the recursive functions written.
+ */
+
+#ifndef _fractals_h
+#define _fractals_h
+
+#include <iostream>
+#include <string>
+#include "complex.h"
+#include "gwindow.h"
+
+// function prototype declarations
+// (If you want to declare your own helper function prototypes, do that near
+//  the top of your .cpp file, not here.  You should NOT modify this file.)
+void drawSierpinskiTriangle(GWindow& window, double x, double y, double size, int order);
+void drawHTree(GWindow& window, double centerX, double centerY, double size, int order);
+void drawTree(GWindow& window, double x, double y, double size, int order);
+int floodFill(GWindow& window, int x, int y, int color);
+void drawMandelbrotSet(GWindow& window, double leftX, double topY, double size,
+                       const Complex& min, const Complex& max,
+                       int iterations, int color);
+
+#endif // _fractals_h
+
+/*
+ * !!! DO NOT MODIFY THIS FILE !!!
+ * !!! DO NOT MODIFY THIS FILE !!!
+ * !!! DO NOT MODIFY THIS FILE !!!
+ */
